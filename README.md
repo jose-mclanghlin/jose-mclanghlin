@@ -24,3 +24,10 @@ C# · ASP.NET Core · EF Core · AWS · Terraform · Terragrunt · Kubernetes ·
 **Contact**
 
 [LinkedIn](https://www.linkedin.com/in/jose-mclanghlin/) · [LeetCode](https://leetcode.com/u/mclanghlin/)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jose-mclanghlin&theme=github_dark">
+  <img alt="GitHub stats" height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jose-mclanghlin&theme=github">
+</picture>
