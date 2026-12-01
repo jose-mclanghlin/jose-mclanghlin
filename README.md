@@ -143,8 +143,8 @@ Base template for **AWS infrastructure with Terraform + Terragrunt**: VPC, EC2/A
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jose-mclanghlin&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jose-mclanghlin&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jose-mclanghlin&theme=radical" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jose-mclanghlin&theme=radical" alt="Top languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=jose-mclanghlin&theme=radical&hide_border=true" alt="GitHub streak" />
