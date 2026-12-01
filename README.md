@@ -28,6 +28,6 @@ C# · ASP.NET Core · EF Core · AWS · Terraform · Terragrunt · Kubernetes ·
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jose-mclanghlin&theme=github_dark">
-  <img alt="GitHub stats" height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jose-mclanghlin&theme=github">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg">
+  <img alt="GitHub stats" height="160" src="./profile-summary-card-output/github/3-stats.svg">
 </picture>
